@@ -49,7 +49,3 @@ def get_data_from_database(user_prompt):
 # Succefully get the results
 # print("Result:", results)
 
-## 3. Build Streamlit App
-
-
-
